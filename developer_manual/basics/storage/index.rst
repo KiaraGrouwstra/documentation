@@ -7,6 +7,7 @@ Storage and database
 
    migrations
    database
+   tables_tips
    configuration
    filesystem
    appdata
